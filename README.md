@@ -4,7 +4,7 @@
 
 # VENOM TECH WRLD
 
-### Telegram bots · Mini Apps · Android apps · APIs · Web tools · Video edits
+### Telegram bots · Mini Apps · Android apps · APIs · Web tools
 
 We build bold, beautiful, useful tools people can open and use in seconds — on Telegram, on the web, and on Android.
 
@@ -12,7 +12,6 @@ We build bold, beautiful, useful tools people can open and use in seconds — on
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/number_venom)
 [![Android App](https://img.shields.io/badge/ANDROID_APP-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://app.venomtechwrld.name.ng)
 [![API](https://img.shields.io/badge/BAN_CHECKER_API-0891B2?style=for-the-badge&logo=fastapi&logoColor=white)](https://api.venomtechwrld.name.ng)
-[![TikTok](https://img.shields.io/badge/VENOM_EDITZ-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@editzby.venom)
 
 </div>
 
@@ -55,7 +54,6 @@ We build bold, beautiful, useful tools people can open and use in seconds — on
 | **Ban Checker API** | One focused API for WhatsApp account-status checks, free API key for developers | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
 | **Emoji ID Studio** | Premium emoji & sticker IDs, full packs, search, favorites and composer — so everyone can find and use premium emoji on Telegram | [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot) |
 | **NOVA** | Our own WhatsApp bot project | [GitHub](https://github.com/Venomtechwrld/NOVA) |
-| **Venom Editz** | Footballer & musician picture/clip edits, cinematic lyric edits, peak edits daily | [@editzby.venom on TikTok](https://www.tiktok.com/@editzby.venom) |
 | **Website Scraper Bot** | Captures browser-visible website content from Telegram | *In development* |
 | **Angel Rina** | A friendly Telegram assistant bot | *Coming soon* |
 
@@ -96,14 +94,6 @@ Everything lives on our own domain, one identity everywhere:
 
 ---
 
-## 🎬 Venom Editz
-
-Musician and footballer edits with beat-synced transitions, cinematic lyric typography and ultra-HD finishing — **peak edits daily**.
-
-[![TikTok](https://img.shields.io/badge/@editzby.venom-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@editzby.venom)
-
----
-
 ## 🛠️ Built with
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -116,7 +106,7 @@ Musician and footballer edits with beat-synced transitions, cinematic lyric typo
 ![Telegram](https://img.shields.io/badge/Telegram_Bots_&_Mini_Apps-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs · Video editing
+Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs
 
 ---
 
@@ -127,7 +117,6 @@ Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs · Video ed
 | 🌐 Website | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
 | 📣 Telegram channel | [@number_venom](https://t.me/number_venom) |
 | 🤖 Main bot | [@venom_mod_bot](https://t.me/venom_mod_bot) |
-| 🎬 TikTok | [@editzby.venom](https://www.tiktok.com/@editzby.venom) |
 | ✉️ Support | [support@venomtechwrld.name.ng](mailto:support@venomtechwrld.name.ng) |
 | 🔌 API | [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng) |
 | 💼 Business | [contact@venomtechwrld.name.ng](mailto:contact@venomtechwrld.name.ng) |
