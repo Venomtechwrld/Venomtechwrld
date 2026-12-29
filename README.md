@@ -19,7 +19,7 @@
 | Project | What it does | Open |
 |---|---|---|
 | **𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑** | WhatsApp account-status checking on Telegram, web and Android | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
-| **Ban Checker API** | One focused API for WhatsApp account-status checks, free API key for developers | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
+| **Ban Checker API** | One focused API for WhatsApp account-status checks, completely free, no API key | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
 | **Emoji ID Studio** | Premium emoji & sticker IDs, full packs, search, favorites and composer — so everyone can find and use premium emoji on Telegram | [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot) |
 | **NOVA** | Our own WhatsApp bot project | [GitHub](https://github.com/Venomtechwrld/NOVA) |
 | **Website Scraper Bot** | Captures browser-visible website content from Telegram | *In development* |
@@ -75,7 +75,7 @@ Content-Type: application/json
 
 - 📖 Documentation: [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng)
 - 🗂️ Repository: [Venomtechwrld/whatsapp-ban-checker-api](https://github.com/Venomtechwrld/whatsapp-ban-checker-api)
-- 🔑 Free API key access for developers — contact [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)
+- 🆓 Completely free for developers — **no API key, no signup**. Questions: [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)
 
 ---
 
