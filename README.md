@@ -6,7 +6,7 @@
 
 ### Telegram bots · Mini Apps · Android apps · APIs · Web tools
 
-We build bold, beautiful, useful tools people can open and use in seconds — on Telegram, on the web, and on Android.
+VENOM TECH WRLD builds many projects across Telegram, WhatsApp, Android, the web and APIs. Every project below is part of the family — explore them all.
 
 [![Website](https://img.shields.io/badge/WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://check.venomtechwrld.name.ng)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/number_venom)
@@ -17,7 +17,24 @@ We build bold, beautiful, useful tools people can open and use in seconds — on
 
 ---
 
-## ⭐ Flagship — 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑
+## 🧩 Our projects
+
+| Project | What it does | Open |
+|---|---|---|
+| **𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑** | WhatsApp account-status checking on Telegram, web and Android | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
+| **Ban Checker API** | One focused API for WhatsApp account-status checks, free API key for developers | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
+| **Emoji ID Studio** | Premium emoji & sticker IDs, full packs, search, favorites and composer — so everyone can find and use premium emoji on Telegram | [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot) |
+| **NOVA** | Our own WhatsApp bot project | [GitHub](https://github.com/Venomtechwrld/NOVA) |
+| **Website Scraper Bot** | Captures browser-visible website content from Telegram | *In development* |
+| **Angel Rina** | A friendly Telegram assistant bot | *Coming soon* |
+| **Domain services** | Check, app, API, pair, CDN and download services on our own domain | [venomtechwrld.name.ng](https://venomtechwrld.name.ng) |
+| **WhatsApp & Telegram tools** | Bots, Mini Apps, pairing and utilities | [Official channel](https://t.me/number_venom) |
+
+---
+
+## ✅ 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑
+
+One of our many projects — WhatsApp account-status checking across Telegram, web and Android.
 
 **WhatsApp Account Status, checked in seconds.**
 
@@ -46,19 +63,6 @@ We build bold, beautiful, useful tools people can open and use in seconds — on
 
 ---
 
-## 🧩 Our projects
-
-| Project | What it does | Open |
-|---|---|---|
-| **𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑** | WhatsApp account-status checking on Telegram, web and Android | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
-| **Ban Checker API** | One focused API for WhatsApp account-status checks, free API key for developers | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
-| **Emoji ID Studio** | Premium emoji & sticker IDs, full packs, search, favorites and composer — so everyone can find and use premium emoji on Telegram | [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot) |
-| **NOVA** | Our own WhatsApp bot project | [GitHub](https://github.com/Venomtechwrld/NOVA) |
-| **Website Scraper Bot** | Captures browser-visible website content from Telegram | *In development* |
-| **Angel Rina** | A friendly Telegram assistant bot | *Coming soon* |
-
----
-
 ## 🔌 Ban Checker API
 
 One job, done well: **WhatsApp account-status checking for developers.**
@@ -75,6 +79,33 @@ Content-Type: application/json
 - 📖 Documentation: [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng)
 - 🗂️ Repository: [Venomtechwrld/whatsapp-ban-checker-api](https://github.com/Venomtechwrld/whatsapp-ban-checker-api)
 - 🔑 Free API key access for developers — contact [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)
+
+---
+
+## ✨ Emoji ID Studio
+
+Premium emoji and sticker IDs, full packs, search, favorites and a composer for Telegram — so everyone can find and use premium emoji.
+
+- 🤖 Bot: [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot)
+
+## 🌟 NOVA
+
+Our own WhatsApp bot project: pair a number, get a session, and use simple commands.
+
+- 🗂️ Repository: [Venomtechwrld/NOVA](https://github.com/Venomtechwrld/NOVA)
+- 🔗 Pair: [pair.venomtechwrld.name.ng](https://pair.venomtechwrld.name.ng)
+
+## 🕸️ Website Scraper Bot
+
+Captures browser-visible website content from Telegram. *In development.*
+
+## 👼 Angel Rina
+
+A friendly Telegram assistant bot. *Coming soon.*
+
+## 🛠️ WhatsApp & Telegram tools
+
+Bots, Mini Apps, pairing tools and utilities across WhatsApp and Telegram — new tools are added as they are ready.
 
 ---
 
@@ -116,7 +147,7 @@ Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs
 |---|---|
 | 🌐 Website | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
 | 📣 Telegram channel | [@number_venom](https://t.me/number_venom) |
-| 🤖 Main bot | [@venom_mod_bot](https://t.me/venom_mod_bot) |
+| 🤖 Telegram bot | [@venom_mod_bot](https://t.me/venom_mod_bot) |
 | ✉️ Support | [support@venomtechwrld.name.ng](mailto:support@venomtechwrld.name.ng) |
 | 🔌 API | [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng) |
 | 💼 Business | [contact@venomtechwrld.name.ng](mailto:contact@venomtechwrld.name.ng) |
@@ -126,7 +157,7 @@ Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs
 
 ### VENOM TECH WRLD
 
-*Building bold ideas into useful tools — check a number, open the app, or say hello.*
+*Building many bold ideas into useful tools — explore our projects and say hello.*
 
 [![Check a Number](https://img.shields.io/badge/CHECK_A_NUMBER-2563EB?style=for-the-badge&logo=whatsapp&logoColor=white)](https://check.venomtechwrld.name.ng)
 [![Open Mini App](https://img.shields.io/badge/OPEN_MINI_APP-7C3AED?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/venom_mod_bot/check)
