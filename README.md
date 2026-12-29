@@ -19,7 +19,7 @@
 | Project | What it does | Open |
 |---|---|---|
 | **𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑** | WhatsApp account-status checking on Telegram, web and Android | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
-| **Ban Checker API** | One focused API for WhatsApp account-status checks, completely free, no API key | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
+| **Ban Checker API** | One focused API for WhatsApp account-status checks, completely free, optional free API key | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
 | **Emoji ID Studio** | Premium emoji & sticker IDs, full packs, search, favorites and composer — so everyone can find and use premium emoji on Telegram | [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot) |
 | **NOVA** | Our own WhatsApp bot project | [GitHub](https://github.com/Venomtechwrld/NOVA) |
 | **Website Scraper Bot** | Captures browser-visible website content from Telegram | *In development* |
@@ -75,7 +75,7 @@ Content-Type: application/json
 
 - 📖 Documentation: [github.com/Venomtechwrld/venom-ban-checker](https://github.com/Venomtechwrld/venom-ban-checker) · [Checker API repo](https://github.com/Venomtechwrld/whatsapp-ban-checker-api)
 - 🗂️ Repository: [Venomtechwrld/whatsapp-ban-checker-api](https://github.com/Venomtechwrld/whatsapp-ban-checker-api)
-- 🆓 Completely free for developers — **no API key, no signup**. Questions: [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)
+- 🆓 Completely free for developers — **no key required** — optional free API key via [Google/email sign-in](https://api.venomtechwrld.name.ng/dashboard). Questions: [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)
 
 ---
 
@@ -115,7 +115,7 @@ Everything lives on our own domain, one identity everywhere:
 | 🏠 Home | [venomtechwrld.name.ng](https://venomtechwrld.name.ng) | VENOM TECH WRLD home |
 | ✅ Check | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) | 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑 on the web |
 | 📲 App | [app.venomtechwrld.name.ng](https://app.venomtechwrld.name.ng) | Official Android app page & safe download |
-| 🔌 API | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) | Ban Checker API (free, no API key) |
+| 🔌 API | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) | Ban Checker API (free, optional free API key) |
 | 📖 Documentation | [github.com/Venomtechwrld/venom-ban-checker](https://github.com/Venomtechwrld/venom-ban-checker) | Full project documentation on GitHub |
 | 🔗 Pair | [pair.venomtechwrld.name.ng](https://pair.venomtechwrld.name.ng) | WhatsApp pairing |
 | 🗄️ CDN | [cdn.venomtechwrld.name.ng](https://cdn.venomtechwrld.name.ng) | File hosting |
