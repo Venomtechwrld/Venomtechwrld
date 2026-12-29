@@ -1,122 +1,146 @@
 <div align="center">
 
-<img src="assets/venom-tech-wrld-banner.png" alt="VENOM TECH WRLD technology brand banner" width="100%">
+<img src="assets/venom-tech-wrld-banner.png" alt="VENOM TECH WRLD" width="100%">
 
-### A team building Telegram bots, mini apps, and WhatsApp utilities
+# VENOM TECH WRLD
 
-**Our team builds and manages projects across popular technologies, including HTML, CSS, JavaScript (including MJS), Node.js, Java, Python, and more.**
+### Telegram bots · Mini Apps · Android apps · APIs · Web tools · Video edits
 
-<img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
-<img src="https://img.shields.io/badge/JAVASCRIPT_%2F_MJS-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript and MJS">
-<img src="https://img.shields.io/badge/NODE.JS-18181B?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
-<img src="https://img.shields.io/badge/JAVA-18181B?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
-<img src="https://img.shields.io/badge/PYTHON-18181B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-<img src="https://img.shields.io/badge/TELEGRAM_BOTS-18181B?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram bots">
-<img src="https://img.shields.io/badge/WHATSAPP_TOOLS-18181B?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp tools">
+We build bold, beautiful, useful tools people can open and use in seconds — on Telegram, on the web, and on Android.
 
-[![Official Telegram Channel](https://img.shields.io/badge/TELEGRAM_CHANNEL-7C3AED?style=flat-square&logo=telegram&logoColor=white)](https://t.me/number_venom)
-[![Community Group](https://img.shields.io/badge/COMMUNITY_GROUP-0891B2?style=flat-square&logo=telegram&logoColor=white)](https://t.me/venom_domain1)
-[![WhatsApp Channel](https://img.shields.io/badge/WHATSAPP_CHANNEL-16A34A?style=flat-square&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb7vtQlDjiOXko7wwP0K)
-[![Email](https://img.shields.io/badge/EMAIL-DB2777?style=flat-square&logo=gmail&logoColor=white)](mailto:venomtechwrld@gmail.com)
+[![Website](https://img.shields.io/badge/WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://check.venomtechwrld.name.ng)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/number_venom)
+[![Android App](https://img.shields.io/badge/ANDROID_APP-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://app.venomtechwrld.name.ng)
+[![API](https://img.shields.io/badge/BAN_CHECKER_API-0891B2?style=for-the-badge&logo=fastapi&logoColor=white)](https://api.venomtechwrld.name.ng)
+[![TikTok](https://img.shields.io/badge/VENOM_EDITZ-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@editzby.venom)
 
 </div>
 
 ---
 
-## Featured projects
+## ⭐ Flagship — 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑
 
-<p>
-<img src="assets/telegram-channel-avatar.jpg" width="48" alt="VENOM TECH WRLD Telegram profile picture">
-<strong> VENOM BAN BOT</strong><br>
-<img src="https://img.shields.io/badge/ACCOUNT_BAN_MANAGEMENT-DC2626?style=flat-square&logo=whatsapp&logoColor=white" alt="Account ban management">
-</p>
+**WhatsApp Account Status, checked in seconds.**
 
-<a href="https://t.me/number_venom/3053"><img src="assets/venom-ban-bot.jpg" width="100%" alt="VENOM BAN BOT image from the official Telegram channel"></a>
+𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑 tells you the account status of a WhatsApp number with a clear result table — active, banned, temporary or permanent restrictions, and whether an appeal/review path exists. It works everywhere our users are: Telegram bot, Telegram Mini App, website, and a native Android app, all synced together when you connect Telegram.
 
-A WhatsApp account-ban management bot. Its post lists permanent and temporary bans, unbanning, status checks, and referral and premium features.
+**Highlights**
 
-[Open the bot →](https://t.me/venom_ban_bot?start=7213308911) · [Channel post →](https://t.me/number_venom/3053)
+- ⚡ Fast account-status checks with a clean, shareable result
+- 🌍 21 languages, 230-country picker, premium flags
+- 🕘 Search history with your exact lifetime total
+- 🔔 Notify-me-when-unbanned watching, with quiet automatic rechecks
+- 📊 Live stats and Top Checkers podium
+- ⭐ Premium, referrals, favorites and settings that sync across bot, Mini App, website and app
+- 🔐 No WhatsApp password or verification code is ever asked for
 
-
----
-
-<p>
-<img src="assets/telegram-channel-avatar.jpg" width="48" alt="VENOM TECH WRLD Telegram profile picture">
-<strong> VENOM BAN CHECKER</strong><br>
-<img src="https://img.shields.io/badge/STATUS_CHECKER-06B6D4?style=flat-square&logo=whatsapp&logoColor=white" alt="Status checker">
-</p>
-
-<a href="https://t.me/number_venom/3062"><img src="assets/venom-ban-checker.jpg" width="100%" alt="VENOM BAN CHECKER image from the official Telegram channel"></a>
-
-A WhatsApp account-status checker. Its post describes ban-status and appeal information, with private, group, guest, and inline access modes.
-
-[Open the bot →](https://t.me/venom_mod_bot?start=bot) · [Mini app →](https://t.me/venom_mod_bot/check) · [Channel post →](https://t.me/number_venom/3062)
-
+| Surface | Link |
+|---|---|
+| 🌐 Website | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
+| 🤖 Telegram bot | [@venom_mod_bot](https://t.me/venom_mod_bot) |
+| 📱 Telegram Mini App | [Open the Mini App](https://t.me/venom_mod_bot/check) |
+| 📲 Android app | [app.venomtechwrld.name.ng](https://app.venomtechwrld.name.ng) |
+| ⬇️ Download the app | [check.venomtechwrld.name.ng/download](https://check.venomtechwrld.name.ng/download) |
+| 🔌 Ban Checker API | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) |
+| 📣 Official channel | [@number_venom](https://t.me/number_venom) |
+| 🛡️ Privacy Policy | [app.venomtechwrld.name.ng/privacy](https://app.venomtechwrld.name.ng/privacy/) |
 
 ---
 
-<p>
-<img src="assets/telegram-channel-avatar.jpg" width="48" alt="VENOM TECH WRLD Telegram profile picture">
-<strong> VENOM XMD</strong><br>
-<img src="https://img.shields.io/badge/AUTOMATION_&_GROUP_TOOLS-7C3AED?style=flat-square&logo=whatsapp&logoColor=white" alt="Automation and group tools">
-</p>
+## 🧩 Our projects
 
-<a href="https://t.me/number_venom/3170"><img src="assets/venom-xmd.jpg" width="100%" alt="VENOM XMD image from the official Telegram channel"></a>
-
-A WhatsApp automation and group-management bot. Its post lists AI and automation, media features, and anti-link, anti-bot, anti-spam, anti-delete, and group-protection tools.
-
-[Open the bot →](https://t.me/venom_xmd_bot?start=start) · [Channel post →](https://t.me/number_venom/3170)
-
-
----
-
-<p>
-<img src="assets/telegram-channel-avatar.jpg" width="48" alt="VENOM TECH WRLD Telegram profile picture">
-<strong> PINTEREST SEARCHER</strong><br>
-<img src="https://img.shields.io/badge/IMAGE_DISCOVERY-C026D3?style=flat-square&logo=pinterest&logoColor=white" alt="Image discovery">
-</p>
-
-<a href="https://t.me/number_venom/3041"><img src="assets/pinterest-searcher.jpg" width="100%" alt="Pinterest Searcher image from the official Telegram channel"></a>
-
-An image-discovery experience inside Telegram, with image search, image-to-image exploration, recommendations, and community sharing features.
-
-[Open the mini app →](https://t.me/Pinterest_Search_ai_Bot/pint) · [Channel post →](https://t.me/number_venom/3041)
-
+| Project | What it does | Open |
+|---|---|---|
+| **𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑** | WhatsApp account-status checking on Telegram, web and Android | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
+| **Ban Checker API** | One focused API for WhatsApp account-status checks, free API key for developers | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) · [GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) |
+| **Emoji ID Studio** | Premium emoji & sticker IDs, full packs, search, favorites and composer — so everyone can find and use premium emoji on Telegram | [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot) |
+| **NOVA** | Our own WhatsApp bot project | [GitHub](https://github.com/Venomtechwrld/NOVA) |
+| **Venom Editz** | Footballer & musician picture/clip edits, cinematic lyric edits, peak edits daily | [@editzby.venom on TikTok](https://www.tiktok.com/@editzby.venom) |
+| **Website Scraper Bot** | Captures browser-visible website content from Telegram | *In development* |
+| **Angel Rina** | A friendly Telegram assistant bot | *Coming soon* |
 
 ---
 
-<p>
-<img src="assets/telegram-channel-avatar.jpg" width="48" alt="VENOM TECH WRLD Telegram profile picture">
-<strong> CUSTOM EMOJI & STICKER PACK BOT</strong><br>
-<img src="https://img.shields.io/badge/TELEGRAM_BOT-8B5CF6?style=flat-square&logo=telegram&logoColor=white" alt="Telegram bot">
-</p>
+## 🔌 Ban Checker API
 
-<a href="https://t.me/number_venom/2773"><img src="assets/custom-emoji-sticker-bot.jpg" width="100%" alt="Custom Emoji and Sticker Pack Bot image from the official Telegram channel"></a>
+One job, done well: **WhatsApp account-status checking for developers.**
 
-Fetches Premium or custom emoji IDs, copies emoji details, reads IDs from emoji-pack links, and explores supported packs.
+```http
+POST https://api.venomtechwrld.name.ng/check/status
+Content-Type: application/json
+```
 
-[Open the bot →](https://t.me/custom_emoji_id_robot) · [Channel post →](https://t.me/number_venom/2773)
+```json
+{ "number": "+1234567890" }
+```
+
+- 📖 Documentation: [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng)
+- 🗂️ Repository: [Venomtechwrld/whatsapp-ban-checker-api](https://github.com/Venomtechwrld/whatsapp-ban-checker-api)
+- 🔑 Free API key access for developers — contact [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)
 
 ---
 
-## Built and maintained by the VENOM TECH WRLD team
+## 🌐 venomtechwrld.name.ng services
 
-We build and manage these projects across popular technologies, including **HTML, CSS, JavaScript (including MJS), Node.js, Java, Python, and more**. Follow our channels for updates and community news.
+Everything lives on our own domain, one identity everywhere:
 
-[![Telegram Channel](https://img.shields.io/badge/FOLLOW-TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/number_venom)
-[![WhatsApp Channel](https://img.shields.io/badge/FOLLOW-WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb7vtQlDjiOXko7wwP0K)
+| Service | Address | What it is |
+|---|---|---|
+| 🏠 Home | [venomtechwrld.name.ng](https://venomtechwrld.name.ng) | VENOM TECH WRLD home |
+| ✅ Check | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) | 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑 on the web |
+| 📲 App | [app.venomtechwrld.name.ng](https://app.venomtechwrld.name.ng) | Official Android app page & safe download |
+| 🔌 API | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) | Ban Checker API documentation |
+| 🔗 Pair | [pair.venomtechwrld.name.ng](https://pair.venomtechwrld.name.ng) | WhatsApp pairing |
+| 🗄️ CDN | [cdn.venomtechwrld.name.ng](https://cdn.venomtechwrld.name.ng) | File hosting |
+| ⬇️ Download | [download.venomtechwrld.name.ng](https://download.venomtechwrld.name.ng) | Downloader |
 
-## Connect
+---
 
-**Email:** [venomtechwrld@gmail.com](mailto:venomtechwrld@gmail.com)  
-**Telegram owner:** [@mr_darkvenom](https://t.me/mr_darkvenom)  
-**Telegram community:** [@venom_domain1](https://t.me/venom_domain1)  
-**Official Telegram channel:** [@number_venom](https://t.me/number_venom)  
-**WhatsApp channel:** [Follow VENOM TECH WRLD](https://whatsapp.com/channel/0029Vb7vtQlDjiOXko7wwP0K)
+## 🎬 Venom Editz
+
+Musician and footballer edits with beat-synced transitions, cinematic lyric typography and ultra-HD finishing — **peak edits daily**.
+
+[![TikTok](https://img.shields.io/badge/@editzby.venom-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@editzby.venom)
+
+---
+
+## 🛠️ Built with
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bots_&_Mini_Apps-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs · Video editing
+
+---
+
+## 📬 Connect
+
+| | |
+|---|---|
+| 🌐 Website | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
+| 📣 Telegram channel | [@number_venom](https://t.me/number_venom) |
+| 🤖 Main bot | [@venom_mod_bot](https://t.me/venom_mod_bot) |
+| 🎬 TikTok | [@editzby.venom](https://www.tiktok.com/@editzby.venom) |
+| ✉️ Support | [support@venomtechwrld.name.ng](mailto:support@venomtechwrld.name.ng) |
+| 🔌 API | [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng) |
+| 💼 Business | [contact@venomtechwrld.name.ng](mailto:contact@venomtechwrld.name.ng) |
+| 🛡️ Privacy | [privacy@venomtechwrld.name.ng](mailto:privacy@venomtechwrld.name.ng) |
 
 <div align="center">
 
-*Building bold ideas into useful tools.*
+### VENOM TECH WRLD
+
+*Building bold ideas into useful tools — check a number, open the app, or say hello.*
+
+[![Check a Number](https://img.shields.io/badge/CHECK_A_NUMBER-2563EB?style=for-the-badge&logo=whatsapp&logoColor=white)](https://check.venomtechwrld.name.ng)
+[![Open Mini App](https://img.shields.io/badge/OPEN_MINI_APP-7C3AED?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/venom_mod_bot/check)
+[![Download App](https://img.shields.io/badge/DOWNLOAD_APP-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://check.venomtechwrld.name.ng/download)
 
 </div>
