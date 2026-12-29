@@ -8,7 +8,7 @@
 
 <p>VENOM TECH WRLD builds many projects across Telegram, WhatsApp, Android, the web and APIs. Every project below is part of the family — explore them all.</p>
 
-<a href="https://check.venomtechwrld.name.ng"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-2563EB?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://t.me/number_venom"><img alt="Telegram" src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://app.venomtechwrld.name.ng"><img alt="Android App" src="https://img.shields.io/badge/ANDROID_APP-16A34A?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a> <a href="https://api.venomtechwrld.name.ng"><img alt="API" src="https://img.shields.io/badge/BAN_CHECKER_API-0891B2?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white"></a>
+<a href="https://check.venomtechwrld.name.ng"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-2563EB?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://t.me/number_venom"><img alt="Telegram" src="https://img.shields.io/badge/TELEGRAM-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://app.venomtechwrld.name.ng"><img alt="Android App" src="https://img.shields.io/badge/ANDROID_APP-2563EB?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a> <a href="https://api.venomtechwrld.name.ng"><img alt="API" src="https://img.shields.io/badge/BAN_CHECKER_API-2563EB?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white"></a>
 
 </div>
 
@@ -124,15 +124,15 @@ Everything lives on our own domain, one identity everywhere:
 
 ## 🛠️ Built with
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bots_&_Mini_Apps-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-2563EB?style=flat-square&logo=android&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bots_&_Mini_Apps-2563EB?style=flat-square&logo=telegram&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-2563EB?style=flat-square&logo=cloudflare&logoColor=white)
 
 Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs
 
@@ -157,6 +157,6 @@ Telegram Bots & Mini Apps · Native Android · Web apps · REST APIs
 
 <p><em>Building many bold ideas into useful tools — explore our projects and say hello.</em></p>
 
-<a href="https://check.venomtechwrld.name.ng"><img alt="Check a Number" src="https://img.shields.io/badge/CHECK_A_NUMBER-2563EB?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot/check"><img alt="Open Mini App" src="https://img.shields.io/badge/OPEN_MINI_APP-7C3AED?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://check.venomtechwrld.name.ng/download"><img alt="Download App" src="https://img.shields.io/badge/DOWNLOAD_APP-16A34A?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
+<a href="https://check.venomtechwrld.name.ng"><img alt="Check a Number" src="https://img.shields.io/badge/CHECK_A_NUMBER-2563EB?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot/check"><img alt="Open Mini App" src="https://img.shields.io/badge/OPEN_MINI_APP-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://check.venomtechwrld.name.ng/download"><img alt="Download App" src="https://img.shields.io/badge/DOWNLOAD_APP-2563EB?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
 
 </div>
