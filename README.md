@@ -73,7 +73,7 @@ Content-Type: application/json
 { "number": "+1234567890" }
 ```
 
-- 📖 Documentation: [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng)
+- 📖 Documentation: [github.com/Venomtechwrld/venom-ban-checker](https://github.com/Venomtechwrld/venom-ban-checker) · [Checker API repo](https://github.com/Venomtechwrld/whatsapp-ban-checker-api)
 - 🗂️ Repository: [Venomtechwrld/whatsapp-ban-checker-api](https://github.com/Venomtechwrld/whatsapp-ban-checker-api)
 - 🆓 Completely free for developers — **no API key, no signup**. Questions: [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)
 
@@ -115,7 +115,8 @@ Everything lives on our own domain, one identity everywhere:
 | 🏠 Home | [venomtechwrld.name.ng](https://venomtechwrld.name.ng) | VENOM TECH WRLD home |
 | ✅ Check | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) | 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑 on the web |
 | 📲 App | [app.venomtechwrld.name.ng](https://app.venomtechwrld.name.ng) | Official Android app page & safe download |
-| 🔌 API | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) | Ban Checker API documentation |
+| 🔌 API | [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng) | Ban Checker API (free, no API key) |
+| 📖 Documentation | [github.com/Venomtechwrld/venom-ban-checker](https://github.com/Venomtechwrld/venom-ban-checker) | Full project documentation on GitHub |
 | 🔗 Pair | [pair.venomtechwrld.name.ng](https://pair.venomtechwrld.name.ng) | WhatsApp pairing |
 | 🗄️ CDN | [cdn.venomtechwrld.name.ng](https://cdn.venomtechwrld.name.ng) | File hosting |
 | ⬇️ Download | [download.venomtechwrld.name.ng](https://download.venomtechwrld.name.ng) | Downloader |
